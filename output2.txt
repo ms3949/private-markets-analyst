@@ -1,0 +1,117 @@
+
+============================================================
+  PRIVATE MARKETS NEWS INTELLIGENCE ANALYST
+============================================================
+  Topic: private credit direct lending 2025
+
+[RAG] Searching McKinsey knowledge base...
+  ✓ Retrieved 3 relevant document(s)
+
+────────────────────────────────────────────────────────────
+  Agent 1: News Fetcher
+────────────────────────────────────────────────────────────
+
+HEADLINE: Direct Lending Surges Amidst Broader Private Debt Challenges  
+CLAIM: Direct lending fundraising grew 2% year-over-year to $122 billion in 2024, while overall private debt fundraising fell by 22%.  
+SOURCE: Financial Times  
+---
+
+HEADLINE: Concentration in Private Debt Market Hits New Highs  
+CLAIM: The top five private debt managers captured 38% of all private debt funds raised in 2024, the highest concentration in a decade.  
+SOURCE: Preqin  
+---
+
+HEADLINE: Mezzanine Financing Plummets, Signaling Shifts in Credit Markets  
+CLAIM: Mezzanine fundraising fell by more than 80% to only $10 billion in 2024, indicating a potential shift in market preferences towards direct lending.  
+SOURCE: PEI Media  
+---
+
+HEADLINE: Longest Fund Closures in History Highlight Increased Investor Scrut...
+
+────────────────────────────────────────────────────────────
+  Agent 2: Analyst + Scorer
+────────────────────────────────────────────────────────────
+  🔧 Tool called: score_article(headline='Direct Lending Surges Amidst Broader Pr, claim='Direct lending fundraising grew 2% year, rag_supported=True)
+     → {"credibility_score": 8.5, "sentiment": "positive", "relevance_score": 5.4, "rag_grounded": true}
+  🔧 Tool called: score_article(headline='Concentration in Private Debt Market Hi, claim='The top five private debt managers capt, rag_supported=True)
+     → {"credibility_score": 8.5, "sentiment": "neutral", "relevance_score": 3.0, "rag_grounded": true}
+  🔧 Tool called: score_article(headline='Mezzanine Financing Plummets, Signaling, claim='Mezzanine fundraising fell by more than, rag_supported=True)
+     → {"credibility_score": 8.5, "sentiment": "neutral", "relevance_score": 5.4, "rag_grounded": true}
+  🔧 Tool called: score_article(headline='Longest Fund Closures in History Highli, claim='Average time to close a private equity , rag_supported=True)
+     → {"credibility_score": 8.5, "sentiment": "positive", "relevance_score": 4.2, "rag_grounded": true}
+  🔧 Tool called: score_article(headline='Private Equity Sees Activity Rebound as, claim='Global private equity deal value increa, rag_supported=True)
+     → {"credibility_score": 8.5, "sentiment": "positive", "relevance_score": 5.4, "rag_grounded": true}
+  🔧 Tool called: get_fundraising_stats(asset_class='all')
+     → {"private_equity_bn": 589, "private_debt_bn": 166, "real_estate_bn": 104, "infrastructure_bn": 106, "total_private_marke
+
+### Overall Narrative
+The private debt market is experiencing a significant divergence in trends, with direct lending thriving amid broader declines in overall fundraising and an alarming drop in mezzanine financing. At the same time, private equity is witnessing a rebound in activity, indicating shifting dynamics across the asset class landscape.
+
+### Per-Article Scores
+
+1. **Direct Lending Surges Amidst Broader Private Debt Challenges**
+   - **Credibility:** 8.5
+   - **Sentiment:** Positive
+   - **Relevance:** 5.4
+   - **RAG-grounded:** Yes
+
+2. **Concentration in Private Debt Market Hits New Highs**
+   - **Credibility:** 8.5
+   - **Sentiment:** Neutral
+   - **Relevance:** 3.0
+   - **RAG-grounded:** Yes
+
+3. **Mezzanine Financing Plummets, Signaling Shifts in Credit Markets**
+   - **Credib...
+
+────────────────────────────────────────────────────────────
+  Agent 3: Reporter
+────────────────────────────────────────────────────────────
+  🔧 Tool called: format_briefing_header(topic='private credit direct lending 2025', num_articles=5, avg_credibility=8.5)
+     → "\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255
+
+```
+├─────────────────────────────────────────────────────────────────────┤
+│                     PRIVATE MARKETS INTELLIGENCE BRIEFING                     │
+├─────────────────────────────────────────────────────────────────────┤
+│ Topic    : private credit direct lending 2025                      │
+│ Date     : 2026-04-05                                                 │
+│ Articles : 5                                                          │
+│ Avg Cred : 8.5/10 (HIGH)                                             │
+│ Source   : McKinsey Global Private Markets Report 2025              │
+└─────────────────────────────────────────────────────────────────────┘
+```
+
+## EXECUTIVE SUMMARY
+The private debt market is bifurcating, with direct lending experiencing robust growth while mezzanine finan...
+
+============================================================
+  FINAL INTELLIGENCE BRIEFING
+============================================================
+```
+├─────────────────────────────────────────────────────────────────────┤
+│                     PRIVATE MARKETS INTELLIGENCE BRIEFING                     │
+├─────────────────────────────────────────────────────────────────────┤
+│ Topic    : private credit direct lending 2025                      │
+│ Date     : 2026-04-05                                                 │
+│ Articles : 5                                                          │
+│ Avg Cred : 8.5/10 (HIGH)                                             │
+│ Source   : McKinsey Global Private Markets Report 2025              │
+└─────────────────────────────────────────────────────────────────────┘
+```
+
+## EXECUTIVE SUMMARY
+The private debt market is bifurcating, with direct lending experiencing robust growth while mezzanine financing faces significant challenges. Concurrently, private equity is rebounding, revealing a dynamic shift in investor preferences and market concentration.
+
+## KEY FINDINGS
+- **Direct Lending Surges Amidst Broader Private Debt Challenges** (Credibility: 8.5)
+- **Private Equity Sees Activity Rebound as Capitals Shift** (Credibility: 8.5)
+- **Mezzanine Financing Plummets, Signaling Shifts in Credit Markets** (Credibility: 8.5)
+- **Concentration in Private Debt Market Hits New Highs** (Credibility: 8.5)
+- **Longest Fund Closures in History Highlight Increased Investor Scrutiny** (Credibility: 8.5)
+
+## MARKET CONTEXT
+These findings align with McKinsey-verified trends for 2024, highlighting an ongoing transformation in private markets. The resilience in direct lending reflects growing demand for customized financing solutions in a tightening credit environment, while the challenges facing mezzanine financing underscore a cautious investor sentiment. The resurgence in private equity activity is indicative of capital repositioning, seeking opportunities in more favorable market conditions.
+
+## ANALYST NOTE
+This briefing synthesizes insights and trends from various sources, reflecting the evolving landscape of private markets which should be interpreted with caution.
