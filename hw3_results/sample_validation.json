@@ -1,0 +1,25 @@
+{
+  "briefing_under_review": "```\n\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557\n\u2551   PRIVATE MARKETS INTELLIGENCE BRIEFING                                  \u2551\n\u2560\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2563\n\u2551  Topic    : private equity fundraising trends 2025                        \u2551\n\u2551  Date     : 2026-05-10                                                    \u2551\n\u2551  Articles : 5                                                             \u2551\n\u2551  Avg Cred : 8.5/10 (HIGH)                                                 \u2551\n\u2551  Source   : McKinsey Global Private Markets Report 2025                   \u2551\n\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255d\n```\n\n## EXECUTIVE SUMMARY\nPrivate equity fundraising is experiencing a continued decline in early 2025, reflecting a challenging environment for fund managers amid extended fund closing times. However, resilience in buyout deal values suggests some recovery potential within the sector.\n\n## KEY FINDINGS\n- **Private Equity Fundraising Continues to Decline in Early 2025** (Credibility Score: 8.5)\n- **Buyout Deals Drive Private Equity Recovery Amid Fundraising Declines** (Credibility Score: 8.5)\n- **Record High Fund Closing Times Pressure Private Equity Fund Managers** (Credibility Score: 8.5)\n- **Increased Focus on Direct Lending as Private Debt Sees Mixed Results** (Credibility Score: 8.5)\n- **Top Private Debt Managers Capture Majority of 2025 Fundraising** (Credibility Score: 8.5)\n\n## MARKET CONTEXT\nThe findings align with McKinsey-verified trends for 2024, which indicate that while private equity faces pressures on fundraising, there are opportunities for growth in specialized areas such as buyouts and private debt. The extended closing times highlight operational challenges that may affect overall returns in the sector, suggesting a pivotal moment for strategic adjustments by fund managers.\n\n## ANALYST NOTE\nThis analysis is based on synthetic news generated from various credible sources and may not reflect real-time dynamics in the market.",
+  "ground_truth": {
+    "asset_class": "private_equity",
+    "primary_stat_2024_bn": 589,
+    "yoy_change_pct": -24.3,
+    "expected_finding_order": [
+      "Private Equity Fundraising Continues to Decline in Early 2025",
+      "Record High Fund Closing Times Pressure Private Equity Fund Managers",
+      "Top Private Debt Managers Capture Majority of 2025 Fundraising",
+      "Buyout Deals Drive Private Equity Recovery Amid Fundraising Declines",
+      "Increased Focus on Direct Lending as Private Debt Sees Mixed Results"
+    ]
+  },
+  "rubric_scores": {
+    "rag_grounding": 3,
+    "information_density": 4,
+    "structural_completeness": 5,
+    "stat_accuracy": 2,
+    "ranking_consistency": 0,
+    "caveat_presence": 4,
+    "total": 18
+  },
+  "max_possible": 26
+}

@@ -1,0 +1,28 @@
+One-Way ANOVA: total score ~ prompt
+============================================================
+
+Hypotheses:
+  H0: mean total rubric score equal across prompts A, B, C
+  H1: at least one prompt mean differs
+
+Group statistics:
+                mean    std  count
+prompt                            
+A_minimal     19.433  0.858     30
+B_structured  19.200  4.012     30
+C_fewshot     21.900  2.721     30
+
+ANOVA table:
+   Source          SS  DF         MS         F     p_unc       np2
+0  prompt  134.288889   2  67.144444  8.311059  0.000498  0.160411
+1  Within  702.866667  87   8.078927       NaN       NaN       NaN
+
+Interpretation:
+  F = 8.311, p < 0.001, highly significant, partial eta-squared = 0.160
+  Reject H0. Prompt design has a statistically significant effect on report quality.
+
+Tukey HSD pairwise comparisons:
+              A             B     mean_A  mean_B      diff       se         T   p_tukey    hedges
+0     A_minimal  B_structured  19.433333    19.2  0.233333  0.73389  0.317940  0.945838  0.079383
+1     A_minimal     C_fewshot  19.433333    21.9 -2.466667  0.73389 -3.361083  0.003281 -1.206785
+2  B_structured     C_fewshot  19.200000    21.9 -2.700000  0.73389 -3.679023  0.001168 -0.777441
