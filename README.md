@@ -2,8 +2,6 @@
 
 A three-agent AI pipeline that monitors private equity and private credit news, fact-checks claims against the McKinsey Global Private Markets Report 2025, scores articles for credibility, and produces a ranked intelligence briefing.
 
-Built for SYSEN 5381 (Cornell, Spring 2026). Homework 2: multi-agent system with RAG and function calling. Homework 3: AI report validation system on top of it.
-
 ## What it does
 
 You give it a topic. It searches a McKinsey-derived knowledge base for relevant facts, generates five recent-style news headlines grounded in those facts, scores each headline for credibility/sentiment/relevance using function-calling tools, then formats a Bloomberg-style intelligence briefing ranked by credibility.
